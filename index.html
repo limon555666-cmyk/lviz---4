@@ -4,8 +4,10 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Мисюра Дмитрий Алексеевич — личная страница</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
 </head>
-<body>
+<body class="home">
 <main>
     <header class="profile">
         <img class="portrait" src="images/photo.jpg" alt="Фотография Дмитрия Мисюры" width="160" height="213">
@@ -71,6 +73,15 @@
             <button type="submit">Отправить</button>
         </form>
         <p>Форма открывает почтовое приложение для отправки сообщения.</p>
+    </section>
+    <section aria-labelledby="interactive-title">
+        <h2 id="interactive-title">Практика JavaScript</h2>
+        <div class="actions">
+            <button type="button" id="greet">Поздороваться</button>
+            <button type="button" id="myBtn">Нажми меня</button>
+            <button type="button" id="count">Счётчик кликов</button>
+            <output id="clicks" for="count" aria-live="polite">0</output>
+        </div>
     </section>
 </main>
 </body>
